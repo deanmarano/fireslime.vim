@@ -38,8 +38,8 @@ exe 'hi CursorLine  guibg='s:bg2
 exe 'hi CursorColumn  guibg='s:bg2
 exe 'hi ColorColumn  guibg='s:bg2
 exe 'hi LineNr guifg='s:fg2' guibg='s:bg2
-exe 'hi VertSplit guifg='s:fg3' guibg='s:bg3
-exe 'hi MatchParen guifg='s:warning2'  gui=underline'
+exe 'hi VertSplit guifg='s:fg2' guibg='s:bg3
+exe 'hi MatchParen guifg='s:warning2' guibg='s:bg3' gui=bold'
 exe 'hi StatusLine guifg='s:fg2' guibg='s:bg3' gui=bold'
 exe 'hi Pmenu guifg='s:fg' guibg='s:bg2
 exe 'hi PmenuSel  guibg='s:bg3
@@ -54,12 +54,12 @@ exe 'hi Comment guifg='s:comment
 exe 'hi Conditional guifg='s:keyword
 exe 'hi Constant guifg='s:const
 exe 'hi Define guifg='s:keyword
-exe 'hi DiffAdd guifg=#000000 guibg=#ddffdd gui=bold'
-exe 'hi DiffDelete guifg=#ff0000'
+exe 'hi DiffAdd guifg=#000000 guibg=#a8d5a2 gui=bold'
+exe 'hi DiffDelete guifg=#000000 guibg=#d98a8a gui=bold'
 exe 'hi DiffChange  guibg='s:bg2
 exe 'hi DiffText guifg=#000000 guibg=#ddddff gui=bold'
 exe 'hi ErrorMsg guifg='s:warning' guibg='s:bg2' gui=bold'
-exe 'hi WarningMsg guifg='s:fg' guibg='s:warning2
+exe 'hi WarningMsg guifg='s:bg' guibg='s:warning2
 exe 'hi Float guifg='s:const
 exe 'hi Function guifg='s:func
 exe 'hi Identifier guifg='s:type'  gui=italic'

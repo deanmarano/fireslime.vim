@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!-- Fireslime Colorscheme Test - HTML -->
+<!-- Open this file in Vim with fireslime loaded to preview HTML syntax highlighting. -->
+<!--
+  Highlight groups tested:
+    htmlLink, htmlStatement, htmlSpecialTagName,
+    plus general groups: Comment, String, Tag, Keyword
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fireslime Colorscheme Test</title>
+  <style>
+    /* ── CSS inside HTML (style is htmlSpecialTagName #ed6840) ── */
+    body {
+      background-color: #350e01;
+      color: #ccbb59;
+      font-family: monospace;
+    }
+    .keyword   { color: #ed6840; }
+    .builtin   { color: #910c08; }  /* ← Can you read this? */
+    .func      { color: #c40000; }  /* ← Can you read this? */
+    .comment   { color: #595859; }  /* ← Can you read this? */
+    .string    { color: #bc9210; }
+    .type      { color: #c93938; }
+    .variable  { color: #fcdb00; }
+    .constant  { color: #c54600; }
+    .normal    { color: #ccbb59; }
+  </style>
+</head>
+<body>
+  <!-- ── htmlStatement: standard tags (#ed6840) ── -->
+  <div class="container">
+    <h1>Fireslime Colorscheme Test</h1>
+    <h2>HTML Syntax Highlighting</h2>
+
+    <p>This file tests how HTML syntax looks with the fireslime colorscheme.</p>
+
+    <!-- ── htmlLink: anchor with href (var #fcdb00 underline) ── -->
+    <a href="https://example.com">This is a link - htmlLink group</a>
+    <a href="/relative/path">Relative link</a>
+    <a href="#anchor">Anchor link</a>
+
+    <!-- ── Various HTML elements ── -->
+    <ul>
+      <li>List item one</li>
+      <li>List item two</li>
+      <li>List item three</li>
+    </ul>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Group</th>
+          <th>Color</th>
+          <th>Readable?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>builtin</td>
+          <td>#910c08</td>
+          <td>Probably not</td>
+        </tr>
+        <tr>
+          <td>func</td>
+          <td>#c40000</td>
+          <td>Barely</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- ── Form elements ── -->
+    <form action="/submit" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" value="fireslime" placeholder="Enter name">
+      <input type="number" min="0" max="21" step="0.1" value="4.5">
+      <select name="grade">
+        <option value="aaa">AAA - Excellent</option>
+        <option value="aa" selected>AA - Good</option>
+        <option value="fail">FAIL - Poor</option>
+      </select>
+      <textarea rows="3" cols="40">Multi-line text area content</textarea>
+      <button type="submit" disabled>Submit</button>
+    </form>
+
+    <!-- ── Inline styles and events ── -->
+    <div style="color: #ccbb59; background: #350e01;" onclick="alert('test')">
+      Inline styled element
+    </div>
+
+    <!-- ── Self-closing tags ── -->
+    <br>
+    <hr>
+    <img src="print.png" alt="Screenshot of fireslime colorscheme">
+
+    <!-- ── Data attributes ── -->
+    <div data-color="#910c08" data-group="builtin" data-contrast="1.2">
+      Element with data attributes
+    </div>
+  </div>
+
+  <!-- ── htmlSpecialTagName: script tag (#ed6840) ── -->
+  <script>
+    // JavaScript inside HTML
+    const palette = {
+      bg: "#350e01",
+      fg: "#ccbb59",
+      builtin: "#910c08",
+    };
+    console.log("Fireslime loaded");
+  </script>
+</body>
+</html>

@@ -54,10 +54,10 @@ exe 'hi Comment guifg='s:comment
 exe 'hi Conditional guifg='s:keyword
 exe 'hi Constant guifg='s:const
 exe 'hi Define guifg='s:keyword
-exe 'hi DiffAdd guifg=#000000 guibg=#a8d5a2 gui=bold'
-exe 'hi DiffDelete guifg=#000000 guibg=#d98a8a gui=bold'
+exe 'hi DiffAdd guifg=#000000 guibg=#a8b878 gui=bold'
+exe 'hi DiffDelete guifg=#000000 guibg=#c97a6a gui=bold'
 exe 'hi DiffChange  guibg='s:bg2
-exe 'hi DiffText guifg=#000000 guibg=#ddddff gui=bold'
+exe 'hi DiffText guifg=#000000 guibg=#d4a040 gui=bold'
 exe 'hi ErrorMsg guifg='s:warning' guibg='s:bg2' gui=bold'
 exe 'hi WarningMsg guifg='s:bg' guibg='s:warning2
 exe 'hi Float guifg='s:const
@@ -76,7 +76,7 @@ exe 'hi StorageClass guifg='s:type'  gui=italic'
 exe 'hi String guifg='s:str
 exe 'hi Tag guifg='s:keyword
 exe 'hi Title guifg='s:fg'  gui=bold'
-exe 'hi Todo guifg='s:fg2'  gui=inverse,bold'
+exe 'hi Todo guifg='s:warning2' guibg='s:bg2' gui=bold'
 exe 'hi Type guifg='s:type
 exe 'hi Underlined   gui=underline'
 

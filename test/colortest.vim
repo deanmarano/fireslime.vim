@@ -39,10 +39,10 @@ function! FireslimeColorTest()
 
   " ── Diff Highlights ──
   call add(groups, {'section': 'DIFF HIGHLIGHTS'})
-  call add(groups, {'name': 'DiffAdd',    'color': 'fg=#000000  bg=#a8d5a2', 'sample': '+ This line was added'})
-  call add(groups, {'name': 'DiffDelete', 'color': 'fg=#000000  bg=#d98a8a', 'sample': '- This line was deleted'})
+  call add(groups, {'name': 'DiffAdd',    'color': 'fg=#000000  bg=#a8b878', 'sample': '+ This line was added'})
+  call add(groups, {'name': 'DiffDelete', 'color': 'fg=#000000  bg=#c97a6a', 'sample': '- This line was deleted'})
   call add(groups, {'name': 'DiffChange', 'color': 'bg=#452115',             'sample': '~ This line was changed'})
-  call add(groups, {'name': 'DiffText',   'color': 'fg=#000000  bg=#ddddff', 'sample': 'The specific changed text within a DiffChange line'})
+  call add(groups, {'name': 'DiffText',   'color': 'fg=#000000  bg=#d4a040', 'sample': 'The specific changed text within a DiffChange line'})
 
   " ── Messages ──
   call add(groups, {'section': 'MESSAGES'})
@@ -72,7 +72,7 @@ function! FireslimeColorTest()
   call add(groups, {'name': 'Tag',          'color': 'fg=#ed6840',             'sample': '<tag> </tag>'})
   call add(groups, {'name': 'Special',      'color': 'fg=#ccbb59',             'sample': 'Special characters and tokens'})
   call add(groups, {'name': 'Operater',     'color': 'fg=#ed6840',             'sample': '+ - * / = == != < > <= >='})
-  call add(groups, {'name': 'Todo',         'color': 'fg=#b2a34e  inverse',    'sample': 'TODO: FIXME: HACK: XXX:'})
+  call add(groups, {'name': 'Todo',         'color': 'fg=#f8c100  bg=#452115  bold', 'sample': 'TODO: FIXME: HACK: XXX:'})
   call add(groups, {'name': 'Underlined',   'color': 'underline',              'sample': 'Underlined text (e.g. links)'})
 
   " ── Language-Specific ──
